@@ -1,0 +1,25 @@
+{
+  "run_id": "20260313_205741",
+  "generated_at": "2026-03-13T20:57:41.724556",
+  "brand_name": "Lumière Botanics",
+  "website_url": "(demo mode)",
+  "product_name": "Radiance Facial Serum",
+  "elapsed_seconds": 0,
+  "results": {
+    "scraping": true,
+    "brand_dna": true,
+    "concepts": true,
+    "prompts": true,
+    "mockups": true,
+    "mockup_count": 20,
+    "gallery": true
+  },
+  "output_structure": {
+    "raw_brand_text": "data/raw_brand_text.txt",
+    "brand_dna": "brand_data/brand_dna.json",
+    "packaging_concepts": "concepts/packaging_concepts.json",
+    "image_prompts": "concepts/image_prompts.json",
+    "mockup_images": "mockups/",
+    "gallery": "gallery/index.html"
+  }
+}

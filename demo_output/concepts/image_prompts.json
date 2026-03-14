@@ -1,0 +1,645 @@
+{
+  "total_prompts": 20,
+  "prompts": [
+    {
+      "concept_id": "C01",
+      "concept_name": "Noir Apothecary",
+      "primary_prompt": "Professional product photography of Noir Apothecary for Lumi\u00e8re Botanics Radiance Facial Serum. A Tall cylindrical dark amber glass bottle, 30ml, flat shoulders, made from Dark amber borosilicate glass with matte finish. Primary color #1C1C1E, secondary #F5F0E8, accent details in #D4AF37. Category: Luxury Minimalist. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "luxury-minimalist"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Noir Apothecary for Lumi\u00e8re Botanics. Tall cylindrical dark amber glass bottle, 30ml, flat shoulders, matte Dark amber borosilicate glass. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C02",
+      "concept_name": "Botanica Transparente",
+      "primary_prompt": "Professional product photography of Botanica Transparente for Lumi\u00e8re Botanics Radiance Facial Serum. A Clear square glass vial, 30ml, cork-style top, made from Clear borosilicate glass with raw finish. Primary color #3D5A3E, secondary #E8DEC8, accent details in #8B7355. Category: Eco-Friendly / Sustainable. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "eco-friendly--sustainable"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Botanica Transparente for Lumi\u00e8re Botanics. Clear square glass vial, 30ml, cork-style top, raw Clear borosilicate glass. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C03",
+      "concept_name": "Protocol Rx",
+      "primary_prompt": "Professional product photography of Protocol Rx for Lumi\u00e8re Botanics Radiance Facial Serum. A Pharmaceutical-style clear glass vial with aluminium crimp cap, 10ml x3 set, made from Type I borosilicate glass vials with frosted finish. Primary color #FFFFFF, secondary #1A1A2E, accent details in #0066CC. Category: Clinical / Pharmaceutical aesthetic. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "clinical--pharmaceutical-aesthetic"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Protocol Rx for Lumi\u00e8re Botanics. Pharmaceutical-style clear glass vial with aluminium crimp cap, 10ml x3 set, frosted Type I borosilicate glass vials. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C04",
+      "concept_name": "Studio Glow",
+      "primary_prompt": "Professional product photography of Studio Glow for Lumi\u00e8re Botanics Radiance Facial Serum. A Squat cylinder, 40ml, wide-mouth with dropper, made from Frosted white glass with frosted finish. Primary color #FF6B6B, secondary #FFEAA7, accent details in #DDA0DD. Category: Modern Lifestyle / DTC. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "modern-lifestyle--dtc"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Studio Glow for Lumi\u00e8re Botanics. Squat cylinder, 40ml, wide-mouth with dropper, frosted Frosted white glass. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C05",
+      "concept_name": "Chromatic Bold",
+      "primary_prompt": "Professional product photography of Chromatic Bold for Lumi\u00e8re Botanics Radiance Facial Serum. A Soft squeeze tube, 50ml, with flat seal end, made from Aluminium laminate tube with glossy finish. Primary color #FF3366, secondary #FFCC00, accent details in #00CCFF. Category: Bold Colorful / Maximalist. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "bold-colorful--maximalist"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Chromatic Bold for Lumi\u00e8re Botanics. Soft squeeze tube, 50ml, with flat seal end, glossy Aluminium laminate tube. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C06",
+      "concept_name": "Herbal Archive",
+      "primary_prompt": "Professional product photography of Herbal Archive for Lumi\u00e8re Botanics Radiance Facial Serum. A Wide-mouth hexagonal glass jar, 50ml, with metal lid, made from Antique amber glass, hexagonal with raw finish. Primary color #8B4513, secondary #F4E4C1, accent details in #2F4F2F. Category: Vintage / Craft aesthetic. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "vintage--craft-aesthetic"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Herbal Archive for Lumi\u00e8re Botanics. Wide-mouth hexagonal glass jar, 50ml, with metal lid, raw Antique amber glass, hexagonal. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C07",
+      "concept_name": "BioForm X",
+      "primary_prompt": "Professional product photography of BioForm X for Lumi\u00e8re Botanics Radiance Facial Serum. A Ergonomic biomorphic form, 35ml, asymmetric grip, made from Matte white HDPE \u2014 sculptural form with matte finish. Primary color #F0F0F0, secondary #1A1A1A, accent details in #00FF88. Category: Futuristic / Tech aesthetic. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "futuristic--tech-aesthetic"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of BioForm X for Lumi\u00e8re Botanics. Ergonomic biomorphic form, 35ml, asymmetric grip, matte Matte white HDPE \u2014 sculptural form. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C08",
+      "concept_name": "Atelier Reserve",
+      "primary_prompt": "Professional product photography of Atelier Reserve for Lumi\u00e8re Botanics Radiance Facial Serum. A Hand-blown irregular glass bottle, approximately 30ml, unique per unit, made from Hand-blown smoked glass \u2014 slight variation per unit with raw finish. Primary color #4A4E69, secondary #C9ADA7, accent details in #9A8C98. Category: Artisanal / Handcrafted. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "artisanal--handcrafted"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Atelier Reserve for Lumi\u00e8re Botanics. Hand-blown irregular glass bottle, approximately 30ml, unique per unit, raw Hand-blown smoked glass \u2014 slight variation per unit. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C09",
+      "concept_name": "Meridian Edit",
+      "primary_prompt": "Professional product photography of Meridian Edit for Lumi\u00e8re Botanics Radiance Facial Serum. A Rigid two-piece box (lid + base), 90x90x60mm, made from 2mm greyboard with linen cloth cover with satin finish. Primary color #F5F0E8, secondary #1C1C1E, accent details in #D4AF37. Category: Modern Lifestyle / DTC. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "modern-lifestyle--dtc"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Meridian Edit for Lumi\u00e8re Botanics. Rigid two-piece box (lid + base), 90x90x60mm, satin 2mm greyboard with linen cloth cover. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C10",
+      "concept_name": "Capsule S\u00e9rum",
+      "primary_prompt": "Professional product photography of Capsule S\u00e9rum for Lumi\u00e8re Botanics Radiance Facial Serum. A Glass ampoule set, 7 x 2ml daily doses in branded tray, made from Type I glass ampoules with frosted finish. Primary color #2C3E50, secondary #ECF0F1, accent details in #3498DB. Category: Modern Lifestyle / DTC. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "modern-lifestyle--dtc"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Capsule S\u00e9rum for Lumi\u00e8re Botanics. Glass ampoule set, 7 x 2ml daily doses in branded tray, frosted Type I glass ampoules. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C11",
+      "concept_name": "Terra Mineral",
+      "primary_prompt": "Professional product photography of Terra Mineral for Lumi\u00e8re Botanics Radiance Facial Serum. A Wide-mouth cylinder, 60ml, with press-fit lid, made from Terracotta ceramic \u2014 kiln-fired with raw finish. Primary color #C4552A, secondary #E8D5C4, accent details in #4A7C59. Category: Eco-Friendly / Sustainable. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "eco-friendly--sustainable"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Terra Mineral for Lumi\u00e8re Botanics. Wide-mouth cylinder, 60ml, with press-fit lid, raw Terracotta ceramic \u2014 kiln-fired. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C12",
+      "concept_name": "White Room Edit",
+      "primary_prompt": "Professional product photography of White Room Edit for Lumi\u00e8re Botanics Radiance Facial Serum. A Flat oval cross-section, 30ml, recessed pump, made from Matte white opaque glass with matte finish. Primary color #FFFFFF, secondary #F8F5F0, accent details in #E0E0E0. Category: Luxury Minimalist. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "luxury-minimalist"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of White Room Edit for Lumi\u00e8re Botanics. Flat oval cross-section, 30ml, recessed pump, matte Matte white opaque glass. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C13",
+      "concept_name": "Gradient Bloom",
+      "primary_prompt": "Professional product photography of Gradient Bloom for Lumi\u00e8re Botanics Radiance Facial Serum. A Tall cylindrical frosted glass, 30ml, gold dropper, made from Frosted ombre-tinted glass (rose to amber gradient) with frosted finish. Primary color #FFB3B3, secondary #D4AF37, accent details in #FF8C69. Category: Modern Lifestyle / DTC. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "modern-lifestyle--dtc"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Gradient Bloom for Lumi\u00e8re Botanics. Tall cylindrical frosted glass, 30ml, gold dropper, frosted Frosted ombre-tinted glass (rose to amber gradient). Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C14",
+      "concept_name": "Pouch Nomad",
+      "primary_prompt": "Professional product photography of Pouch Nomad for Lumi\u00e8re Botanics Radiance Facial Serum. A Stand-up flexible pouch, 50ml, with spout, made from Metallic silver flexible laminate with glossy finish. Primary color #C0C0C0, secondary #1A1A1A, accent details in #FFD700. Category: Modern Lifestyle / DTC. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "modern-lifestyle--dtc"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Pouch Nomad for Lumi\u00e8re Botanics. Stand-up flexible pouch, 50ml, with spout, glossy Metallic silver flexible laminate. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C15",
+      "concept_name": "Ink + Petal",
+      "primary_prompt": "Professional product photography of Ink + Petal for Lumi\u00e8re Botanics Radiance Facial Serum. A Square glass bottle, 30ml, flat cap, made from Clear glass with hand-applied rice paper exterior with raw finish. Primary color #2B2B2B, secondary #F8F3E8, accent details in #C41E3A. Category: Artisanal / Handcrafted. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "artisanal--handcrafted"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Ink + Petal for Lumi\u00e8re Botanics. Square glass bottle, 30ml, flat cap, raw Clear glass with hand-applied rice paper exterior. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C16",
+      "concept_name": "Prism Luxe",
+      "primary_prompt": "Professional product photography of Prism Luxe for Lumi\u00e8re Botanics Radiance Facial Serum. A Faceted crystal-cut glass bottle, 25ml, made from Lead-free crystal glass, faceted with glossy finish. Primary color #E8E0D5, secondary #C0A882, accent details in #B8860B. Category: Luxury Minimalist. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "luxury-minimalist"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Prism Luxe for Lumi\u00e8re Botanics. Faceted crystal-cut glass bottle, 25ml, glossy Lead-free crystal glass, faceted. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C17",
+      "concept_name": "Neon Lab",
+      "primary_prompt": "Professional product photography of Neon Lab for Lumi\u00e8re Botanics Radiance Facial Serum. A UV-reactive fluorescent glass vial, 20ml, clinical cap, made from UV-reactive borosilicate glass \u2014 glows under UV light with raw finish. Primary color #0D0D0D, secondary #00FF88, accent details in #FF00FF. Category: Experimental / Avant-garde. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "experimental--avant-garde"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Neon Lab for Lumi\u00e8re Botanics. Uv-reactive fluorescent glass vial, 20ml, clinical cap, raw UV-reactive borosilicate glass \u2014 glows under UV light. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C18",
+      "concept_name": "Sculptural Form No.1",
+      "primary_prompt": "Professional product photography of Sculptural Form No.1 for Lumi\u00e8re Botanics Radiance Facial Serum. A Artist-designed sculptural form \u2014 irregular, organic curves, 30ml, made from Porcelain-coated glass with satin finish. Primary color #8B9EB7, secondary #F0E8DF, accent details in #B5A99A. Category: Experimental / Avant-garde. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "experimental--avant-garde"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Sculptural Form No.1 for Lumi\u00e8re Botanics. Artist-designed sculptural form \u2014 irregular, organic curves, 30ml, satin Porcelain-coated glass. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C19",
+      "concept_name": "The Naked Formula",
+      "primary_prompt": "Professional product photography of The Naked Formula for Lumi\u00e8re Botanics Radiance Facial Serum. A Solid serum stick \u2014 zero liquid, zero packaging, made from Zero packaging \u2014 anhydrous solid format with raw finish. Primary color #F4F0E8, secondary #2C2C2C, accent details in #4A8C5C. Category: Eco-Friendly / Sustainable. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "eco-friendly--sustainable"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of The Naked Formula for Lumi\u00e8re Botanics. Solid serum stick \u2014 zero liquid, zero packaging, raw Zero packaging \u2014 anhydrous solid format. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    },
+    {
+      "concept_id": "C20",
+      "concept_name": "Lumi\u00e8re Signature",
+      "primary_prompt": "Professional product photography of Lumi\u00e8re Signature for Lumi\u00e8re Botanics Radiance Facial Serum. A Custom pillar bottle, 30ml, proprietary form \u2014 angular base, curved top, made from Dark amber borosilicate glass, proprietary mould with satin finish. Primary color #1C1C1E, secondary #F5F0E8, accent details in #D4AF37. Category: Premium Brand-Aligned. Shot on a clean surface with professional studio lighting \u2014 softbox from upper-left, subtle fill from right, white reflector below. Camera angle: 3/4 view, slight elevation, product centered in frame. Background: off-white seamless paper. Ultra-sharp focus on label and surface details. The packaging communicates premium skincare. Photorealistic product photography, commercial quality, 4K resolution, no watermarks, no text distortion. Style: luxury beauty editorial. Surface has subtle marble texture. Depth of field: f/8, everything in crisp focus. Colour grading: warm and clean.",
+      "negative_prompt": "blurry, low resolution, distorted label, bad typography, amateur photography, harsh flash, overexposed, underexposed, warped bottle, unrealistic materials, plastic-looking glass, fake lighting, background distractions, watermark, text errors",
+      "style_tags": [
+        "product photography",
+        "luxury beauty",
+        "studio lighting",
+        "photorealistic",
+        "commercial photography",
+        "4K",
+        "high resolution",
+        "premium-brand-aligned"
+      ],
+      "camera_settings": {
+        "angle": "3/4 view, slight elevation",
+        "distance": "mid-shot",
+        "lighting": "Softbox upper-left key, fill right, white reflector below",
+        "background": "Off-white seamless paper with subtle gradient"
+      },
+      "technical_specs": {
+        "aspect_ratio": "1:1",
+        "quality_tags": [
+          "photorealistic",
+          "product photography",
+          "high resolution",
+          "studio quality"
+        ]
+      },
+      "alt_angle_prompt": "Front-facing product shot of Lumi\u00e8re Signature for Lumi\u00e8re Botanics. Custom pillar bottle, 30ml, proprietary form \u2014 angular base, curved top, satin Dark amber borosilicate glass, proprietary mould. Straight-on camera angle, perfectly centred. White cyclorama background. Even studio lighting. Focus on label typography and surface texture. Commercial beauty photography."
+    }
+  ]
+}

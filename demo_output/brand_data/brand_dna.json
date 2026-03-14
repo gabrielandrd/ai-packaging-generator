@@ -1,0 +1,120 @@
+{
+  "brand_name": "Lumi\u00e8re Botanics",
+  "product_name": "Radiance Facial Serum",
+  "brand_tone": "Refined, scientific, quietly luxurious",
+  "brand_personality": [
+    "sophisticated",
+    "trustworthy",
+    "innovative",
+    "mindful",
+    "elegant"
+  ],
+  "target_audience": {
+    "primary": "Urban professional women 28-45, educated, income-conscious but willing to invest in quality skincare",
+    "secondary": "Men entering premium skincare, 30-50, minimalist lifestyle",
+    "psychographics": [
+      "efficacy-driven",
+      "ingredient-conscious",
+      "sustainability-minded"
+    ],
+    "age_range": "28-50",
+    "lifestyle": "Modern urban professional, values quality over quantity"
+  },
+  "brand_values": [
+    "scientific efficacy",
+    "botanical integrity",
+    "sustainable luxury",
+    "transparent sourcing"
+  ],
+  "brand_story": "Born from a collaboration between a French perfumer and a biotech researcher, Lumi\u00e8re Botanics bridges the gap between nature and science. Each formula is developed over 3 years of clinical testing, using only botanicals at peak bioavailability.",
+  "color_palette": {
+    "primary_colors": [
+      "#1C1C1E",
+      "#F5F0E8"
+    ],
+    "secondary_colors": [
+      "#8B7355",
+      "#C4A882"
+    ],
+    "accent_colors": [
+      "#D4AF37"
+    ],
+    "color_mood": "Warm neutrals grounded in dark authority, with golden accents of scientific precision",
+    "color_rationale": "Dark sophisticated base signals premium positioning, warm beiges evoke botanicals, gold touches suggest efficacy and prestige"
+  },
+  "typography_style": {
+    "heading_style": "Elegant thin serif \u2014 Didot or Optima, generous tracking",
+    "body_style": "Clean humanist sans \u2014 Gill Sans or Futura Light",
+    "tone": "Refined editorial",
+    "font_suggestions": [
+      "Didot",
+      "Optima",
+      "Gill Sans",
+      "Libre Baskerville",
+      "Cormorant Garamond"
+    ]
+  },
+  "visual_design_language": {
+    "overall_aesthetic": "Clinical luxury \u2014 where the lab meets the forest",
+    "texture_and_finish": "Frosted glass, matte paper labels, subtle embossing",
+    "illustration_style": "Fine-line botanical illustrations, scientific diagram aesthetic",
+    "photography_style": "Clean studio photography, marble surfaces, selective macro focus",
+    "pattern_use": "Minimal \u2014 occasional fine geometric grid or botanical linework",
+    "negative_space": "generous"
+  },
+  "packaging_aesthetic": {
+    "primary_style": "luxury minimalist with botanical science",
+    "secondary_styles": [
+      "clinical precision",
+      "eco-conscious premium"
+    ],
+    "shelf_presence": "Stands apart through restrained confidence \u2014 no shouting, just certainty",
+    "premium_signals": [
+      "heavy glass",
+      "gold foil typography",
+      "tight tolerances",
+      "weighted cap"
+    ],
+    "sustainability_signals": [
+      "FSC paper",
+      "recyclable glass",
+      "minimal plastic",
+      "refill program"
+    ]
+  },
+  "product_positioning": {
+    "price_tier": "premium",
+    "competitive_space": "Between clinical skincare (La Roche-Posay) and luxury botanical (Aesop, Tata Harper)",
+    "key_differentiators": [
+      "3-year clinical testing",
+      "bioavailability-optimised botanicals",
+      "transparent ingredient sourcing"
+    ],
+    "category": "Premium facial skincare \u2014 serums",
+    "positioning_statement": "Lumi\u00e8re Botanics is the serum for those who demand both nature's wisdom and science's proof."
+  },
+  "design_do_list": [
+    "Use heavy, substantial packaging that communicates quality through weight",
+    "Integrate botanical line drawings at micro scale",
+    "Employ precise, restrained typography with generous white space",
+    "Use frosted or dark tinted glass to protect formula integrity",
+    "Incorporate gold as an accent, never dominant"
+  ],
+  "design_dont_list": [
+    "Avoid bright, saturated colors that feel mass-market",
+    "No plastic components unless fully recycled/recyclable",
+    "Avoid busy, crowded layouts \u2014 let each element breathe"
+  ],
+  "competitor_references": [
+    "Aesop",
+    "Tata Harper",
+    "La Mer",
+    "Augustinus Bader"
+  ],
+  "inspiration_references": [
+    "Apothecary cabinets",
+    "Parisian lab aesthetics",
+    "Japanese wabi-sabi minimalism",
+    "Art Deco scientific illustration"
+  ]
+}

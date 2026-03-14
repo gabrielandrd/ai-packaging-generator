@@ -1,0 +1,45 @@
+# ──────────────────────────────────────────────────────────────────────────────
+# AI Packaging Generator — Configuration File
+# ──────────────────────────────────────────────────────────────────────────────
+
+# Claude API settings
+claude:
+  model: claude-opus-4-5          # Claude model for all generation steps
+  max_tokens: 8192                 # Max response tokens
+  # model options: claude-opus-4-5 | claude-sonnet-4-5 | claude-haiku-4-5
+
+# Website scraper settings
+scraper:
+  max_pages: 15                    # Maximum pages to scrape
+  max_depth: 2                     # Link crawl depth (0 = only homepage)
+  request_delay: 0.8               # Seconds between requests (be polite!)
+  timeout: 15                      # Request timeout in seconds
+
+# Nano Banana 2 image generation settings
+nano_banana:
+  api_url: "https://api.nanobanana.ai/v2/generate"
+  api_key_env: "NANO_BANANA_API_KEY"  # Environment variable for API key
+  default_model: "nb2-packaging-pro"   # NB2 model variant
+  
+  # Image dimensions
+  width: 1024
+  height: 1024
+  
+  # Generation quality
+  steps: 30                        # Diffusion steps (higher = better quality, slower)
+  guidance_scale: 7.5              # Prompt adherence (7-9 recommended)
+  
+  # Output
+  num_images_per_concept: 1        # 1 = primary shot; 2 = primary + alt angle
+  output_format: "png"             # png | jpg | webp
+  
+  # Performance
+  max_concurrent: 3                # Parallel API calls
+  retry_attempts: 3                # Retry on failure
+  retry_delay: 2.0                 # Seconds between retries
+  timeout: 60                      # API call timeout in seconds
+
+# Gallery settings
+gallery:
+  embed_images: true               # Embed images as base64 (self-contained HTML)
+  max_image_size_kb: 2048          # Max image size to embed (larger will be linked)
